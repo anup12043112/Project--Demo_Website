@@ -1,0 +1,772 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 10px;
+}
+/* Navigation Bar */
+.navbar{
+    display: flex;
+    background: linear-gradient(to right, rgb(144, 0, 255), rgb(179, 0, 255), red);
+    height: 9vh;
+    background-size: cover;
+    position: sticky;
+    top: 0;
+}
+
+/* Navigation Bar Div */
+.logo{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Navigation Bar Logo */
+.logo img{
+    width: 15%;
+    border-radius: 150px;
+    border: 2px solid black;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    
+}
+
+/* Navigation Bar List Items */
+.nav-list{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-list li{
+    display: flex;
+    margin: 20px 90px;
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.nav-list li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    
+}
+.nav-list li:hover{
+    font-size: 27px;
+    margin: 20px 65px;
+}
+.nav-list li a:hover{
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 5px white, 0 0 10px white;
+    transition: all ease-in-out 0.1s;
+}
+.nav-list li a:active{
+    transition: all ease-in-out .2s ;
+}
+
+/* Class Description Section or Home Menu */
+.class-sec{
+    display: flex;
+    background: url("Classes/BG2.jpg");
+    width: 100%;
+    height: 80vh;
+}
+
+.owner-img{
+    width: 40%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+.owner-img img{
+    width: 50%;
+    border-radius: 150px;
+    border: 3px solid gray;
+}
+.director{
+    width: 160px;
+    text-align: center;
+    color: rgb(225, 0, 255);
+    box-shadow: 0 0 5px rgb(0, 0, 0), 0 0 10px rgb(0, 0, 0);
+    border-radius: 7px;
+    margin-top: 3%;
+    margin-left: 3%;
+    font-size: 22px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.description{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.description .quote{
+    margin-left: 6%;
+    font-size: 20px;
+    margin-bottom: 5%;
+}
+.class-name{
+   margin-left: 10%;
+   color: red;
+   text-shadow: 0 0 .5rem white, 0 0 1rem white;
+   margin-bottom: 5%;
+   font-size: 50px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.quote{
+   margin: 10px 10px;
+}
+span{
+    color: brown;
+    font-weight: bold;
+}
+.subs{
+    margin-left: 45%;
+    margin-top: -70%;
+    width: 90px;
+    height: 30px;
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 6px;
+    background-color: rgb(255, 0, 0);
+    color: aliceblue;
+}
+.subs:hover{
+    background: transparent;
+    color: black;
+    box-shadow: 0 0 5px rgb(0, 0, 0), 0 0 10px black, 0 0 15px black;
+    cursor: pointer;
+}
+
+/* HOME SECTION */
+#home{
+    width: 100%;
+    display: flex;
+    background-color:antiquewhite
+}
+.sec-starter{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ADVERTISMENT */
+.ad{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.ad img{
+    margin: 3%;
+    width: 60%;
+}
+
+/* FIRST EDUCATION SECTION */
+.left-eduSec{
+    background-color: bisque;
+    width: 100%;
+    height: 45vh;
+    display: flex;
+}
+.leftimg{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.leftimg img{
+    width: 60%;
+    border-radius: 3px;
+}
+.leftDesc{
+    width: 80%;
+    display: flex;
+    align-items: center;  
+}
+.leftDesc p{
+    width: 80%;
+    font-size: 23px;  
+}
+
+/* SECOND EDUCATION SECTION */
+.right-eduSec{
+    background-color: bisque;
+    width: 100%;
+    height: 45vh;
+    display: flex;
+}
+.rightDesc{
+    width: 80%;
+    display: flex;
+    align-items: center;  
+}
+.rightDesc p{
+    width: 180%;
+    font-size: 23px;  
+    margin-left: 34%;
+}
+.rightimg{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rightimg img{
+    width: 60%;
+    border-radius: 3px;
+}
+#subject{
+    width: 100%;
+    background-color: rgb(157 187 187);
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 2%;
+    padding-bottom: 4%;
+}
+
+/* SUBJECT SECTION */
+
+/* LEFT SECTION */
+.ryt-subj{
+    display: flex;
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(157 187 187);
+}
+.rytSubDesc{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.subName{
+    width: 81%;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.subDesc{
+    width: 80%;
+    font-size: 22px;
+    margin-left: 31%;
+    margin-top: 2%;
+    
+}
+.ryt-subimg{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ryt-subimg img{
+    width: 50%;
+    border-radius: 10px;
+    border: 3px solid rgb(0, 0, 0);
+}
+
+/* RIGHT SECTION */
+.lft-subj{
+    display: flex;
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(157 187 187);
+
+}
+.lftSubDesc{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.lsubName{
+    width:19%;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: -9%;
+    
+}
+.lsubDesc{
+    width: 80%;
+    font-size: 22px;
+    margin-top: 2%;
+    margin-left: -5%;
+    margin-bottom: 2%;
+}
+.lft-subimg{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lft-subimg img{
+    width: 50%;
+    border-radius: 10px;
+    border: 3px solid rgb(0, 0, 0);
+}
+.chemsubName{
+    margin-left: -2%;
+}
+.sst{
+    width: 75%;
+}
+
+
+/* TEACHER SECTION */
+#teacher{
+    width: 100%;
+    background-color: rgb(92 88 88);
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 2%;
+    padding-bottom: 4%;
+}
+
+.teacher-sec{
+    background-color: rgb(92 88 88);
+    display: flex;
+    width: 100%;
+    height: 11vh;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.circle{
+    width: 8vh;
+    height: 8vh;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 150px;
+    box-shadow: 0 0 5px white, 0 0 10px white, 0 0 15px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 29px;
+    color: aliceblue;
+}
+.teacher-imgsec{
+    background-color: rgb(92 88 88);
+    display: flex;
+    width: 100%;
+    
+}
+.teacher-img{
+    width: 50%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    
+}
+.teacher-img img{
+    width: 40%;
+    height: 50%;
+    border: 3px solid black;
+    border-radius: 6px;
+    transition: all ease-in-out .3s;
+
+}
+.teacher-name{
+    display: flex;
+    width: 60%;
+    margin: auto;
+    
+}
+.teacher-name p{
+    width: 40%;
+    margin: -10% -15% ;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 25px;
+    color: aliceblue;
+    text-shadow: 0 0 5px white;
+}
+.change{
+    width: 15%;
+    font-size: 90%;
+    height: 4vh;
+    color: rgb(255, 255, 255);
+    background-color: rgba(250, 235, 215, 0);
+    text-shadow: 0 0 2px red;
+    border-radius: 7px;
+    box-shadow: 0 0 5px rgb(255, 255, 255), 0 0 10px rgb(255, 255, 255);
+}
+.change:hover{
+    box-shadow: 0 0 5px rgb(255, 255, 255), 0 0 10px rgb(255, 255, 255), 0 0 15px white, 0 0 20px white;
+    cursor: pointer;
+    transition: all ease-in-out .1s;
+}
+.change:active{
+    background-color: red;
+    color: aliceblue;
+    transition: all ease-in-out .1s;
+}
+
+/* CONTACT SECTION */
+#contact{
+    width: 100%;
+    background-color:antiquewhite;
+    text-align: center;
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 2%;
+    padding-bottom: 4%;
+}
+.cont-sec{
+    display: flex;
+    width: 100%;
+    height: 30vh;
+}
+.whtlogo{
+    width: 50%;
+    display: flex;
+}
+.whtlogo img{
+    width: 10%;
+    height: 27%;
+    display: flex;
+    margin-top: 10%;
+    margin-left: 85%;
+}
+
+.lnk{
+    display: flex;
+}
+.lnk p{
+    font-size: 22px;
+    margin-top: 93%;
+    margin-left: -15%;
+    
+}
+.lnk p a{
+    text-decoration: none;
+}
+.lnk p a:hover{
+    color: red;
+    text-shadow: 0 0 5px rgb(255, 0, 0);
+}
+@media (max-width:672px) {
+    .navbar{
+        width: 100%;
+        display: flex;
+        height: 6vh;
+    }
+    .nav-list{
+        display: flex;
+    }
+    .nav-list li{
+        margin: 5% 5%;
+        font-size: 18px;
+    }
+    .class-sec{
+        height: 60vh;
+    }
+    .left-eduSec{
+        height: 20vh;
+    }
+    .leftDesc p{
+        width: 80%;
+        font-size: 18px;
+    }
+    .right-eduSec{
+        height: 20vh;
+    }
+    .rightDesc p{
+        width: 80%;
+        font-size: 18px;
+    }
+    .subName{
+        margin-left: 11%;
+    }
+    .subDesc{
+        font-size: 17px;
+        width: 70%;
+    }
+    .ryt-subj{
+        height: 20vh;
+    }
+    .chemsubName{
+        margin-left: 6%;
+    }
+    .sst{
+        width: 75%;
+    }
+    .lft-subj{
+        height: 20vh;
+    }
+    .lsubName{
+        margin-left: -6%;
+    }
+    .lsubDesc{
+        font-size: 18px;
+    }
+    .teacher-name p{
+        width: 50%;
+        
+    }
+    .change{
+        height: 2vh;
+        width: 20%;
+        font-size: 54%;
+        margin-left: -34%;
+        margin-top: 2vh;
+    }
+}
+@media (min-width:600px) and (max-width:1140px) {
+    .navbar{
+        width: 100%;
+        display: flex;
+        height: 6vh;
+    }
+    .nav-list{
+        display: flex;
+    }
+    .nav-list li{
+        margin: 5% 5%;
+        font-size: 18px;
+    }
+    .class-sec{
+        height: 60vh;
+    }
+    .left-eduSec{
+        height: 20vh;
+    }
+    .leftDesc p{
+        width: 80%;
+        font-size: 18px;
+    }
+    .right-eduSec{
+        height: 20vh;
+    }
+    .rightDesc p{
+        width: 80%;
+        font-size: 18px;
+    }
+    
+    .subName{
+        margin-left: 11%;
+    }
+    .subDesc{
+        font-size: 17px;
+        width: 70%;
+    }
+    .ryt-subj{
+        height: 20vh;
+    }
+    .chemsubName{
+        margin-left: 6%;
+    }
+    .sst{
+        width: 75%;
+    }
+    .lft-subj{
+        height: 20vh;
+    }
+    .lsubName{
+        margin-left: -6%;
+    }
+    .lsubDesc{
+        font-size: 18px;
+    }
+    .teacher-sec {
+        width: 100%;
+        height: 6vh;
+    
+    }
+    .circle{
+        width: 10%;
+        height: 69%;
+        border-radius: 150%;
+        margin-bottom: 9%;
+        margin-top: 10%;
+    }
+    .teacher-name p{
+        width: 70%;
+    }
+    .change{
+        height: 2vh;
+        width: 30%;
+        font-size: 54%;
+        margin-left: -34%;
+        margin-top: 3vh;
+    }
+    .cont-sec {
+        display: flex;
+        width: 100%;
+        height: 10vh;
+    }
+    .lnk p {
+        font-size: 22px;
+        margin-top: 33%;
+        margin-left: -35%;
+    }
+    .whtlogo img {
+        width: 10%;
+        height: 27%;
+        display: flex;
+        margin-top: 10%;
+        margin-left: 78%;
+    }
+}
+@media (max-width:550px) {
+    .navbar {
+        width: 100%;
+        display: flex;
+        height: 6vh;
+    }
+    .nav-list{
+        width: 90%;
+    }
+    .nav-list li {
+        margin: 1.3rem;
+        font-size: 1.3rem;
+    }
+    .logo img{
+        width: 3rem;
+        border: .1rem solid white;
+    }
+    .owner-img img {
+       width: 9rem;
+       border: .2rem solid white;
+    }
+    .director {
+        font-size: 1.4rem;
+        width: 7rem;
+        height: 1.8rem;
+    }
+    .class-sec {
+        height: 40vh;
+    }
+    .class-name {
+        font-size: 2rem;
+    }
+    .description .quote {
+        font-size: 1rem;
+    }
+    .subs {
+        width: 3rem;
+        height: 1.3rem;
+        font-size: .7rem;
+        margin-bottom: 2rem;
+        margin-left: 2rem;
+    }
+    .left-eduSec {
+        height: 20vh;
+    }
+    .leftimg {
+        width: 11rem;
+    }
+    .leftDesc p {
+        width: 80%;
+        font-size: 1rem;
+    }
+    .right-eduSec {
+        height: 20vh;
+    }
+    .rightimg {
+        width: 11rem;
+    }
+    .rightDesc p {
+        width: 80%;
+        font-size: 1rem;
+    }
+    #subject {
+        width: 100%;
+        font-size: 2.3rem;
+    }
+    .ryt-subj {
+        height: 25vh;
+    }
+    .subName {
+        font-size: 1.9rem;
+    }
+    .subDesc {
+        font-size: 1rem;
+        width: 70%;
+    }
+    .ryt-subimg img{
+        border: .2rem solid;
+    }
+    .lft-subj {
+        height: 25vh;
+    }
+    .lft-subimg img {
+        border: .2rem solid;
+    }
+    .lsubName {
+        font-size: 1.9rem;
+    }
+    .lsubDesc {
+        font-size: 1rem;
+    }
+    #teacher {
+        width: 100%;
+        font-size: 2.3rem;
+    }
+    .teacher-sec {
+        height: 7vh;
+    }
+    .circle {
+        width: 4vh;
+        height: 4vh;
+        font-size: 1.8rem;
+        box-shadow: inset 0 0 .5rem white, 0 0 .5rem white;
+    }
+    .teacher-imgsec {
+       height: 30vh;
+    }
+    .teacher-imgsec img{
+       width: 10vh;
+       border: .2rem solid black;
+    }
+    .teacher-name p {
+        width: 80%;
+        font-size: 1.5rem;
+    }
+    .change {
+        height: 3.4vh;
+        width: 13vh;
+        font-size: .9rem;
+        margin-left: -17vh;
+        border: .1rem white;
+        box-shadow: inset 0 0 .4rem white, 0 0 .4rem white, inset 0 0 .8rem white, 0 0 .8rem white;
+    }
+    #contact {
+        width: 100%;
+        font-size: 2.3rem;
+    }
+    .cont-sec {
+        display: flex;
+        width: 100%;
+        height: 20vh;
+    }
+    .whtlogo {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .whtlogo img {
+        width: 3.5rem;
+        height: 3.5rem;
+        margin-left: 10rem;
+        margin-top: 0%;
+    }
+    .lnk {
+        display: flex;
+        justify-content:left;
+        align-items: center;
+    }
+    .lnk p {
+        font-size: 22px;
+        margin-right: 2rem;
+        margin-bottom: 10.5rem;
+    }
+}
